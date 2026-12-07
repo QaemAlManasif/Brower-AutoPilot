@@ -1,0 +1,57 @@
+# Dependencies and build output
+node_modules/
+bin/
+obj/
+dist/
+build/
+out/
+.next/
+__pycache__/
+*.pyc
+[Pp]ublish/
+artifacts/
+TestResults/
+
+# Installers and packaged builds (attach to GitHub Releases instead)
+*.exe
+*.msi
+*.msix
+*.msixbundle
+*.appx
+*.zip
+*.crx
+*.xpi
+website/public/downloads/
+
+# Local-only folders
+Backups/
+builds-*/
+scratch/
+.claude/worktrees/
+.claude/settings.local.json
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pfx
+*.pem
+*.key
+*.p12
+
+# Packaged plugins and mobile builds
+*.streamDeckPlugin
+*.apk
+*.aab
+*.icuewidget
+
+# Python envs, local databases, debug symbols, logs
+.venv/
+venv/
+pgdata/
+*.pdb
+*.log
+# Local tokens
+shutdown-token.txt
+*token*.txt
+*-key.txt
